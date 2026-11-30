@@ -190,6 +190,14 @@ This directly overlaps PostCode's conceptual-change review and sustained-use que
 
 Review basis (23 November 2026): indexed primary arXiv abstract and metadata only. Direct abstract, versioned abstract, HTML and PDF retrieval failed. Study instruments, implementation, and full limitations remain unassessed.
 
+**Lei, J., Sha, Y., Wang, S., Li, W., Sun, J., Lu, C., & Tian, X. (2026). _DeepRadio: A Human–Agent Workspace for Physical Radio Development._ Preprint, arXiv:2611.09418; submitted 6 November 2026.** [Paper](https://arxiv.org/abs/2611.09418)
+
+Links revisable specifications, version-bound verification claims, and consequential-action controls. In a counterbalanced 20-participant BLE deployment study, 19 succeeded with DeepRadio versus 10 with Codex plus GNU Radio Companion. Both conditions had the same model, hardware and references; the baseline included a visual flowgraph and project inspection/editing/execution. Understanding outcomes were perceptions, not independently assessed judgment.
+
+This is close prior art for qualified accounts and collaborative practice. Compare one changed architectural assumption: which evidence becomes stale, what remains unresolved, and how the human revises the account. Evaluate account fidelity separately from task completion. Reuse would require inspecting the domain-specific implementation.
+
+Review basis (30 November 2026): primary metadata and selected v1 sections 4.4, 5.3, 6–7 and Appendix B. The comparison bundles mechanisms, uses mainly university participants with varied programming experience, and tests one bounded task. It establishes neither source-independent practice nor long-term maintenance benefits. Newly found within the overlap window; no replication.
+
 ### 1.3 Code comprehension and software visualization
 
 **Gao, J., Xue, Y., Xie, X., Cao, J., et al. (2026). _Understanding Codebase like a Professional! Human–AI Collaboration for Code Comprehension._ ICPC 2026.**
