@@ -198,6 +198,22 @@ This is close prior art for qualified accounts and collaborative practice. Compa
 
 Review basis (30 November 2026): primary metadata and selected v1 sections 4.4, 5.3, 6–7 and Appendix B. The comparison bundles mechanisms, uses mainly university participants with varied programming experience, and tests one bounded task. It establishes neither source-independent practice nor long-term maintenance benefits. Newly found within the overlap window; no replication.
 
+**Treude, C. (2026). _Software Engineering After Human Comprehension? Review the Checks Instead of Code._ Preprint, arXiv:2612.01434; submitted 1 December 2026.** [Paper](https://arxiv.org/abs/2612.01434)
+
+Proposes accepting changes within predefined authorized classes through independently assessed checks, reserving human review for exceptions, specifications and verification mechanisms. It distinguishes independence of authority, execution and reasoning, and retains architectural assessment where checks are inadequate.
+
+This challenges an assumption that better per-change inspection is always the appropriate response to agent throughput. For PostCode's collaborative-practice question, compare which architectural judgments require investigation and which can rely on qualified verification evidence. A bounded task could expose an inadequate acceptance criterion and test whether the human notices its missing assumption. The proposal does not establish that architectural understanding or implementation expertise becomes unnecessary.
+
+Review basis (7 December 2026): primary metadata and selected v1 sections on review by exception, independence, the refund example, verification/validation and comprehension limits. This is an argument and illustrative design, not an evaluated workflow. Its mechanisms are comparison hypotheses, not demonstrated gains.
+
+**Oertel, J., Klünder, J., & Hebig, R. (2026). _The Comprehension Gap in LLM-Assisted Software Development: An Experiment._ Preprint, arXiv:2611.24216; submitted 18 November 2026.** [Paper](https://arxiv.org/abs/2611.24216)
+
+A crossover experiment with 35 participants contrasts self-written, chat-assisted and previously unseen Java solutions. Participants found more introduced mutations in self-written than chat-assisted code, while chat reduced programming time. The study uses local Qwen3-32B chat, small method-level tasks and source inspection; mutation finding occurs without additional assistance.
+
+For direct-human evaluation, this motivates separating production success, later investigation performance and perceived understanding. Adapt the delayed investigation pattern to architectural questions and retained accounts, with capable repository-enabled chat as the comparator. The original chat condition is not that baseline.
+
+Review basis (7 December 2026): primary metadata and selected v1 design, task/tool, results and validity sections. Participants had Java skills; source exposure is integral to the test. Recall of self-written code may contribute to the measured difference. Convenience sampling, small tasks and the chat-only configuration limit transfer to sustained architectural practice or people without programming experience. No replication.
+
 ### 1.3 Code comprehension and software visualization
 
 **Gao, J., Xue, Y., Xie, X., Cao, J., et al. (2026). _Understanding Codebase like a Professional! Human–AI Collaboration for Code Comprehension._ ICPC 2026.**
@@ -423,6 +439,30 @@ Compares AST, call-graph, dependency, documentation-enriched, and hybrid reposit
 This is useful evidence for task-dependent analysis selection and for exposing reusable repository projections to agents within a shared practice. The treatment combines representation content, instructions, and a map-first hook, and uses one model configuration with one run per instance. Benchmark success and token use do not establish account fidelity, patch quality, human usefulness, or the no-source premise.
 
 Review basis (9 November 2026): primary metadata and selected full-text sections on workflows, benchmarks, results, behavioral analysis, discussion, and validity threats.
+
+**Ghimire, B., & Damian, D. (2026). _Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code._ Preprint, arXiv:2611.29916; submitted 23 November 2026.** [Paper](https://arxiv.org/abs/2611.29916)
+
+Checks path claims and dependency rules against repository history. Of 184 checkable rules, 33 were confirmed violated when written, usually by pre-existing code. This distinguishes an inaccurate description, later staleness and an intended migration; an imperative rule is not evidence that implementation already conforms.
+
+For PostCode's account-quality question, use conflicting context-file rules and implementation as cases for preserving intended versus implemented architecture, exceptions and unresolved correspondence. Compare a retained account against ordinary maintained notes without assuming either is authoritative.
+
+Review basis (7 December 2026): primary metadata and selected v1 methods, rule validation, results, discussion and threats. Rule extraction combines keywords, LLM proposals and human review; static imports omit some dependencies and roughly half the rule sentences were uncheckable. Secondary review was not blind. Human usefulness and causal effects of agent use were not established. Manuscript journal formatting does not establish acceptance; artifacts were not run.
+
+**Phong, P. T., & Hung, P. D. (2026). _ADR-Control: Do LLM Coding Agents Follow Architectural Decisions? An Evaluation of ADR-Grounded Code Generation._ INLG 2026, pp. 301–309, October 2026.** [Paper](https://aclanthology.org/2026.inlg-long.15/)
+
+Proposes structured accepted decisions, obligations, rejected alternatives and typed verification traces. Its pilot holds patches fixed across five tasks in one .NET repository and varies reviewer evidence. Two repetitions favor structured ADR context over prose on canonical constraint-ID identification; generation and repair superiority are not tested.
+
+For PostCode's account-quality and agent-exchange questions, compare whether a qualified account preserves the decision, forbidden alternative and verification obligation separately. A useful follow-up would score semantically equivalent findings independently of identifier format, alongside trace accuracy.
+
+Review basis (7 December 2026): publisher metadata and PDF sections 3–5 and limitations. The structured condition exposes canonical representations while scoring requires canonical IDs, limiting interpretation of its advantage. No human study or independently validated architectural oracle; incomplete executable validation cannot establish end-to-end correctness. Newly found older work, not a December publication; no artifact replication.
+
+**Mastouri, M., Ksontini, E., & Barrak, A. (2026). _Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems._ Preprint, arXiv:2612.05071; submitted 3 December 2026; reports acceptance at the AAAI 2027 AgenticSE workshop.** [Paper](https://arxiv.org/abs/2612.05071)
+
+Separates repository claims, the outer framework graph, nested execution structure and deployment packaging in 443 public systems. Under its control-based agent definition, 62 of 93 fixed-roster multi-agent systems were not identifiable as multi-agent from the outer graph alone.
+
+This supplies concrete account-quality cases for PostCode: compare views whose apparent disagreement follows from different boundaries, and expose omitted nested behavior rather than treating a convenient graph as complete. Inspect one pinned nested-agent case against independent source evidence before adopting its annotations as a reference.
+
+Review basis (7 December 2026): primary metadata and selected v1 definitions, sampling/annotation, results and threats. The Python/LangGraph corpus requires deployment artifacts and a popularity floor. Annotation is partly single-reviewer and classification depends on definitions; shipped configuration is not observed production execution. No human-interface or source-independent practice result, and no replication-package execution.
 
 ### 1.5 LLMs and software architecture — broader background
 
