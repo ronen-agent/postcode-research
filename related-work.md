@@ -76,6 +76,14 @@ For PostCode, this is conceptual prior art at the direct-investigation and colla
 
 Review basis (23 November 2026): primary metadata and selected PDF introduction, understanding definitions, reference architecture, and pattern discussion. No implementation or human study was validated.
 
+**Palomba, F., et al. (2026). _Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap._ Preprint, arXiv:2612.14807; submitted 9 December 2026.** [Paper](https://arxiv.org/abs/2612.14807)
+
+Proposes typed, scoped, versioned intent whose owners govern clarification, evidence judgments and trade-offs. Intent elements move from proposal through validation and binding to revision or retirement; checks and operational evidence remain associated with versions. Independent checking is a design obligation, not a consequence of assigning different agent roles.
+
+This overlaps PostCode's retained intentions and collaborative-practice questions, alongside MAGE and CAIA. Compare a changed assumption across an owner-governed intent artifact and PostCode's qualified, potentially competing accounts. Retention alone is not distinctive, and an account's provenance must not imply decision authority.
+
+Review basis (14 December 2026): primary metadata and selected PDF sections 5.1–5.2, including the artifact sketch and principles. This is a conceptual roadmap, not an evaluated implementation. The illustrative evidence counts are not deployment results. Journal-template dates do not establish publication or acceptance. No research-direction change is implied.
+
 ### 1.2 Human oversight of software agents
 
 **Dhanorkar, S., Passi, S., & Vorvoreanu, M. (2026). _Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents._ FAccT 2026 / arXiv:2606.05391.**
@@ -213,6 +221,22 @@ A crossover experiment with 35 participants contrasts self-written, chat-assiste
 For direct-human evaluation, this motivates separating production success, later investigation performance and perceived understanding. Adapt the delayed investigation pattern to architectural questions and retained accounts, with capable repository-enabled chat as the comparator. The original chat condition is not that baseline.
 
 Review basis (7 December 2026): primary metadata and selected v1 design, task/tool, results and validity sections. Participants had Java skills; source exposure is integral to the test. Recall of self-written code may contribute to the measured difference. Convenience sampling, small tasks and the chat-only configuration limit transfer to sustained architectural practice or people without programming experience. No replication.
+
+**McCullough-Richard, H. (2026). _Governance Without Authorship: Answering for Agent-Built Systems._ Preprint, arXiv:2612.11807; primary metadata dates submission to 30 November 2026; submitted to AGENT 2027.** [Paper](https://arxiv.org/abs/2612.11807)
+
+A first-person study follows a senior CS undergraduate without prior Swift/iOS experience. Agents supplied much technical judgment while the developer selected controls and authorized work. A research-record check caught a later recurrence, but other controls failed; four of seven registered measures missed expectations. Logging itself was an intervention, and much gate evidence concerned research or companion projects.
+
+For PostCode's collaborative-practice and formative-method questions, preserve who judged evidence, who authorized action, and whether a new control caught a later failure. Compare these separately from delivery or approval.
+
+Review basis (14 December 2026): primary metadata and selected v1 methods, context, findings and validity sections. One participant was also sole human analyst; tools and tasks changed together. Prior agent experience and CS education preclude a no-programming-expertise inference. No recorded application-source reading does not independently prove source-independent architectural competence. Newly found within the overlap window.
+
+**Tang, N., Cheng, R., Ross, A., Macvean, A., & Dong, T. (2026). _Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe._ Preprint, arXiv:2612.11660; submitted 7 December 2026.** [Paper](https://arxiv.org/abs/2612.11660)
+
+Studies how session histories become retained agent rules. A design space based on ten systems and six interviews was explored with five practitioners using examples generated from their own histories. Participants described lost detail during consolidation, premature resolution of open issues, and a tension between provenance detail and inspection effort.
+
+This supplies constructive comparison material for PostCode's retained-account lifecycle and agent exchange. Test a consolidation against the original qualified accounts, checking whether unresolved questions survive. Separately investigate when progressive evidence disclosure supports a consequential architectural judgment; rule use and rule benefit require different evidence.
+
+Review basis (14 December 2026): primary metadata and selected v1 probe, formative-study, rationale and limitations sections. Participants were Google employees and mostly returning interviewees. Recognition and preferences do not establish improved performance; there was no ungrounded comparison. Proposed structured rule representations remain a design direction, not a validated architectural-account mechanism.
 
 ### 1.3 Code comprehension and software visualization
 
@@ -464,6 +488,22 @@ This supplies concrete account-quality cases for PostCode: compare views whose a
 
 Review basis (7 December 2026): primary metadata and selected v1 definitions, sampling/annotation, results and threats. The Python/LangGraph corpus requires deployment artifacts and a popularity floor. Annotation is partly single-reviewer and classification depends on definitions; shipped configuration is not observed production execution. No human-interface or source-independent practice result, and no replication-package execution.
 
+**Krijgsman, J., Maillette de Buy Wenniger, G., & Maathuis, C. (2026). _Capturing Design Intent Before The Code._ Preprint, arXiv:2611.35056; submitted 25 November 2026.** [Paper](https://arxiv.org/abs/2611.35056)
+
+Sdlicit generates linked requirements, decisions and scenarios. Its structural trace measure checks whether cited identifiers exist; its semantic measure uses heuristic text similarity. The headless comparison disables human elicitation and contrasts a retrying pipeline with single-prompt generation. More links do not establish better decisions; semantic-coverage differences were not statistically significant. Replay against ten selected Semantic Kernel ADRs uses similarity and a same-provider model judge.
+
+For architectural-account quality, distinguish valid references, meaningful correspondence, preserved alternatives and human usefulness. Test a linked but substantively wrong account before adopting trace coverage as a quality signal. A historical decision is one reference, not the uniquely correct design.
+
+Review basis (14 December 2026): newly accessible v1 sections 4.2–4.4 and conclusions, plus metadata and introductory material. Earlier access failures remain historical. No user study, implementation inspection or replication; identifier validity and parser compliance do not establish reduced documentation drift or implementation conformance. This extends an existing lead, not a new publication.
+
+**Waseem, M., et al. (2026). _Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of FORMA._ Preprint, arXiv:2612.11837; submitted 5 December 2026.** [Paper](https://arxiv.org/abs/2612.11837)
+
+FORMA separates evidence access and accepted strength, constraint evaluation, collaboration permission and execution completion. Its controlled benchmark changes disclosure or issuer arrangements while holding constraints and declared worlds fixed. Blocking can reflect unavailable evidence rather than an established violation; usable attestations still depend on issuer honesty.
+
+This is a concrete account-quality comparison for PostCode's epistemological contract. Exercise one constraint with missing, contradictory and dishonestly attested evidence, preserving the reason for each result. Compare the information disclosed and trust assumed, not merely the fraction of blocked actions.
+
+Review basis (14 December 2026): primary metadata and selected v1 approach, benchmark construction, results and threats. Template-generated worlds are not representative industrial architectures. The oracle shares semantic utilities with the classifier; agreement is not independent validation. Modelled approval counters are not observed approvals or human effort. No human-usefulness result or artifact replication; acceptance beyond the preprint was not verified.
+
 ### 1.5 LLMs and software architecture — broader background
 
 **Schmid, L., Hey, T., Armbruster, M., et al. (2025). _Software Architecture Meets LLMs: A Systematic Literature Review._ arXiv:2505.16697.**
@@ -503,6 +543,14 @@ Compares 1,130 agentic and 1,130 human-authored performance PRs. Validation repo
 Relevant to PostCode's distinction between recorded assertions and observations: a benchmark mentioned in a PR is not an independently established measurement. Read alongside Qi et al.; the studies use different sampling and validation methods, so their percentages are not interchangeable.
 
 Review basis (12 October 2026): arXiv metadata, abstract, and selected full-text sections on reported metrics and validity threats; no independent replication.
+
+**Patel, S., Sehgal, Y., Panahandeh, M., Tetreault, F., & Ezzati-Jivan, N. (2026). _Let Code Measure, Let the LLM Explain: Answering Kernel Trace Questions with TraceAssist._ Preprint, arXiv:2612.12143; submitted 7 December 2026; manuscript submitted to ICPE 2027's Industry Track.** [Paper](https://arxiv.org/abs/2612.12143)
+
+TraceAssist separates question interpretation, computed trace findings and explanation. Findings retain observation windows and caveats. On its constructed benchmark, verdict balanced accuracy was 0.93 versus 0.79 for Codex with the same answering model and shell access to full traces. Correct verdicts did not imply fully correct explanations.
+
+For PostCode's account-quality question, compare qualified measurements and interpretation against capable tool-enabled investigation. Include absent symptoms, ambiguous questions and unavailable evidence; independently assess explanation contents and human decisions.
+
+Review basis (14 December 2026): primary metadata and selected v1 design, benchmark, comparison, results and threats. The benchmark informed development; a larger model assists target selection, some instructions supply extra context, and baselines ran once. Small single-fault traces and model-graded explanation samples limit transfer. No human-interface evaluation, general analysis guarantee or replication.
 
 ### 1.7 Established traditions requiring further assessment
 
